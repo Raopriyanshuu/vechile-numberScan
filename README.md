@@ -1,84 +1,231 @@
-# Vehicle Number Plate Scanner
+# 🚗 Vehicle Number Plate Scanner
 
-This application uses YOLOv8 for vehicle detection and EasyOCR for number plate recognition. It consists of a React frontend and a Python Flask backend.
+An AI-powered Vehicle Number Plate Scanner built with **React.js**, **Flask**, **YOLOv8**, and **EasyOCR**. The application detects and recognizes vehicle license plates in real time using a live webcam or uploaded images.
 
-## Features
+---
 
-- Real-time number plate scanning using YOLOv8 and EasyOCR
-- Automatic and manual scanning modes
-- Display of scanned plates with timestamps and confidence scores
-- Ability to delete scanned plates
-- Responsive design with Tailwind CSS
+## 📸 Demo
 
-## Setup Instructions
+> Add screenshots or a demo GIF here.
 
-### Backend Setup
+![Home Page](./assets/home.png)
 
-1. Navigate to the server directory:
-   ```
-   cd server
-   ```
+---
 
-2. Create a virtual environment (optional but recommended):
-   ```
-   python -m venv venv
-   ```
+## ✨ Features
 
-3. Activate the virtual environment:
-   - Windows:
-     ```
-     venv\Scripts\activate
-     ```
-   - macOS/Linux:
-     ```
-     source venv/bin/activate
-     ```
+- 🚘 Real-time vehicle number plate detection
+- 🔤 OCR-based text extraction using EasyOCR
+- 📷 Live webcam support
+- 🖼️ Image upload for scanning
+- 🔄 Automatic & manual scanning modes
+- 📊 Confidence score for detected plates
+- 🕒 Scan history with timestamps
+- 🗑️ Delete scanned records
+- 📱 Responsive UI with Tailwind CSS
 
-4. Install the required packages:
-   ```
-   pip install -r requirements.txt
-   ```
+---
 
-5. Run the Flask server:
-   ```
-   python app.py
-   ```
+## 🛠️ Tech Stack
 
-### Frontend Setup
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- React Webcam
 
-1. Navigate to the client directory:
-   ```
-   cd client
-   ```
+### Backend
+- Flask
+- Python
 
-2. Install the required packages:
-   ```
-   npm install
-   ```
+### AI / Machine Learning
+- YOLOv8
+- EasyOCR
+- OpenCV
+- NumPy
 
-3. Run the development server:
-   ```
-   npm run dev
-   ```
+---
 
-## Usage
+## 📂 Project Structure
 
-1. Open the application in your browser (typically at http://localhost:5173)
-2. Allow camera access when prompted
-3. Use the "Scan Plate" button to manually scan a number plate
-4. Or use the "Start Auto-Scan" button to automatically scan every 3 seconds
-5. Scanned plates will appear in the list below with timestamps and confidence scores
-6. Use the delete button to remove plates from the list
+```
+vechile-numberScan/
+│
+├── client/                 # React Frontend
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── server/                 # Flask Backend
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── yolov8n.pt
+│   ├── yolov8s.pt
+│   └── venv/
+│
+└── README.md
+```
 
-## Troubleshooting
+---
 
-- If the camera doesn't work, make sure you've granted camera permissions in your browser
-- If scanning doesn't work, check that both the frontend and backend servers are running
-- For best results, ensure good lighting and hold the camera steady
-- The YOLOv8 model may take a few seconds to load on first run
+# 🚀 Getting Started
 
-## Technologies Used
+## 1️⃣ Clone the Repository
 
-- Frontend: React, Tailwind CSS
-- Backend: Flask, YOLOv8, EasyOCR
-- Camera: react-webcam 
+```bash
+git clone https://github.com/Raopriyanshuu/vechile-numberScan.git
+cd vechile-numberScan
+```
+
+---
+
+## 2️⃣ Backend Setup
+
+Navigate to the server folder.
+
+```bash
+cd server
+```
+
+### Create a Virtual Environment
+
+> **Use Python 3.11**
+
+```bash
+py -3.11 -m venv venv
+```
+
+### Activate the Virtual Environment
+
+**Windows (Git Bash)**
+
+```bash
+source venv/Scripts/activate
+```
+
+**Windows (CMD)**
+
+```cmd
+venv\Scripts\activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Backend
+
+```bash
+python app.py
+```
+
+The backend will run at:
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## 3️⃣ Frontend Setup
+
+Open another terminal.
+
+```bash
+cd client
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the frontend
+
+```bash
+npm run dev
+```
+
+The frontend will run at
+
+```
+http://localhost:5173
+```
+
+---
+
+# 📖 How It Works
+
+1. Open the application.
+2. Allow camera access.
+3. Click **Scan Plate** or **Start Auto Scan**.
+4. The image is sent to the Flask backend.
+5. YOLOv8 detects the license plate.
+6. EasyOCR extracts the plate number.
+7. Results are displayed with confidence and timestamp.
+
+---
+
+# 📷 Screenshots
+
+| Home Page | Detection |
+|-----------|-----------|
+| Add Screenshot | Add Screenshot |
+
+---
+
+# 🔮 Future Improvements
+
+- Vehicle detection before plate detection
+- Multiple plate detection
+- Export scan history
+- Database integration
+- User authentication
+- Cloud deployment
+- Dark mode
+- Mobile optimization
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository.
+2. Create a new branch.
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes.
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to your branch.
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request.
+
+---
+
+# 👨‍💻 Author
+
+**Raosaheb Priyanshu**
+
+- GitHub: https://github.com/Raopriyanshuu
+- LinkedIn: https://www.linkedin.com/in/htmlpriyanshu/
+
+---
+
+# ⭐ Show Your Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub!
